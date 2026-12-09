@@ -128,7 +128,7 @@ class PMPro_Email_Template_PMProGL_Gift_Purchased_Admin extends PMPro_Email_Temp
 			return array(
 				'!!pmprogl_giver_display_name!!' => esc_html__( 'The display name of the user who gifted the membership.', 'pmpro-gift-levels' ),
 				'!!pmprogl_giver_email!! ' => esc_html__( 'The email address of the user who gifted the membership.', 'pmpro-gift-levels' ),
-				'!!pmpro_gift_recipient_email!!' => esc_html__( 'The email address of the recipient of the gift.', 'pmpro-gift-levels' ),
+				'!!pmpro_gift_recipient_email!!' => esc_html__( 'The email address of the recipient of the gift (empty if the gift was not emailed to a recipient).', 'pmpro-gift-levels' ),
 				'!!pmprogl_gift_code_url!!' => esc_html__( 'The URL to the page where the recipient can redeem their gift.', 'pmpro-gift-levels' ),
 				'!!pmprogl_gift_message!!' => esc_html__( 'The message the giver included with the gift.', 'pmpro-gift-levels' ),
 				'!!pmprogl_gift_code!!' => esc_html__( 'The gift code the recipient can use to redeem their gift.', 'pmpro-gift-levels' ),
@@ -154,7 +154,7 @@ class PMPro_Email_Template_PMProGL_Gift_Purchased_Admin extends PMPro_Email_Temp
 		return array(
 			'{{ pmprogl_giver_display_name }}' => esc_html__( 'The display name of the user who gifted the membership.', 'pmpro-gift-levels' ),
 			'{{ pmprogl_giver_email }}' => esc_html__( 'The email address of the user who gifted the membership.', 'pmpro-gift-levels' ),
-			'{{ pmpro_gift_recipient_email }}' => esc_html__( 'The email address of the recipient of the gift.', 'pmpro-gift-levels' ),
+			'{{ pmpro_gift_recipient_email }}' => esc_html__( 'The email address of the recipient of the gift (empty if the gift was not emailed to a recipient).', 'pmpro-gift-levels' ),
 			'{{ pmprogl_gift_code_url }}' => esc_html__( 'The URL to the page where the recipient can redeem their gift.', 'pmpro-gift-levels' ),
 			'{{ pmprogl_gift_message }}' => esc_html__( 'The message the giver included with the gift.', 'pmpro-gift-levels' ),
 			'{{ pmprogl_gift_code }}' => esc_html__( 'The gift code the recipient can use to redeem their gift.', 'pmpro-gift-levels' ),
@@ -191,7 +191,7 @@ class PMPro_Email_Template_PMProGL_Gift_Purchased_Admin extends PMPro_Email_Temp
 		$email_template_variables = array(
 			'pmprogl_giver_display_name' => $this->giver->display_name,
 			'pmprogl_giver_email' => $this->giver->user_email,
-			'pmpro_gift_recipient_email' => $this->get_recipient_email(),
+			'pmpro_gift_recipient_email' => get_pmpro_membership_order_meta( $morder->id, 'pmprogl_recipient_email', true ),
 			'pmprogl_gift_code_url' => pmpro_url( 'checkout', '?level=' . $this->gift_level_id . '&discount_code=' . $this->gcode ),
 			'pmprogl_gift_message' => wp_unslash( $this->gift_message ),
 			'pmprogl_gift_code' => $this->gcode,
