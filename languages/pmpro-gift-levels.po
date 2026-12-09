@@ -2,20 +2,20 @@
 # This file is distributed under the same license as the Paid Memberships Pro - Gift Levels Add On plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - Gift Levels Add On 1.1.4\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-18T19:33:38+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-09T16:03:52+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Gift Levels Add On 1.1.5\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-gift-levels\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: pmpro-gift-levels.php
+#: pmpro-gift-levels.php:3
 msgid "Paid Memberships Pro - Gift Levels Add On"
 msgstr ""
 
@@ -265,10 +265,10 @@ msgid "Gift recipient's email address is not valid."
 msgstr ""
 
 #: includes/email.php:10
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:82
 #: includes/email.php:29
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:86
 #: includes/email.php:34
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:82
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:86
 msgid "Gift Recipient"
 msgstr ""
 
@@ -279,10 +279,10 @@ msgid "This email is sent when the gift giver provides the recipient email addre
 msgstr ""
 
 #: includes/email.php:16
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:74
 #: includes/email.php:35
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:78
 #: includes/email.php:40
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:74
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:78
 msgid "Gift Purchased"
 msgstr ""
 
@@ -293,10 +293,10 @@ msgid "This email is sent to the gift giver as confirmation of their purchase af
 msgstr ""
 
 #: includes/email.php:22
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:74
 #: includes/email.php:41
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:78
 #: includes/email.php:46
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:74
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:78
 msgid "Gift Purchased (admin)"
 msgstr ""
 
@@ -413,28 +413,28 @@ msgid "Account: !!pmprogl_giver_display_name!! (!!pmprogl_giver_email!!)"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: pmpro-gift-levels.php
+#: pmpro-gift-levels.php:4
 msgid "https://www.paidmembershipspro.com/add-ons/pmpro-gift-levels/"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-gift-levels.php
+#: pmpro-gift-levels.php:5
 msgid "Sell a gift certificate that generates a unique gift code for membership to your site."
 msgstr ""
 
 #. Author of the plugin
-#: pmpro-gift-levels.php
+#: pmpro-gift-levels.php:7
 msgid "Paid Memberships Pro"
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-gift-levels.php
+#: pmpro-gift-levels.php:8
 msgid "https://www.paidmembershipspro.com"
 msgstr ""
 
 #: classes/pmprogl-class-member-edit-panel.php:9
-#: includes/frontend.php:68
 #: classes/pmprogl-class-member-edit-panel.php:13
+#: includes/frontend.php:68
 #: includes/frontend.php:72
 msgid "Purchased Gift Codes"
 msgstr ""
@@ -460,414 +460,414 @@ msgid "This email is sent to the admin as confirmation of gift purchase after ch
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:119
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:119
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:127
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:125
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:151
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:121
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:147
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:129
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:155
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:129
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:155
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:119
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:121
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:147
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:125
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:151
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:127
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:129
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:155
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:133
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:159
 msgid "The display name of the user who gifted the membership."
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:120
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:120
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:128
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:126
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:152
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:122
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:148
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:130
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:156
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:130
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:156
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:120
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:122
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:148
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:126
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:152
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:128
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:130
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:156
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:134
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:160
 msgid "The email address of the user who gifted the membership."
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:121
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:121
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:129
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:127
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:153
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:123
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:149
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:131
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:157
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:131
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:157
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:121
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:123
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:149
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:127
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:153
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:129
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:131
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:157
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:135
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:161
 msgid "The email address of the recipient of the gift."
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:122
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:122
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:130
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:128
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:154
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:124
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:150
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:132
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:158
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:132
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:158
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:122
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:124
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:150
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:128
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:154
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:130
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:132
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:158
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:136
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:162
 msgid "The URL to the page where the recipient can redeem their gift."
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:123
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:123
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:131
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:129
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:155
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:125
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:151
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:133
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:159
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:133
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:159
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:123
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:125
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:151
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:129
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:155
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:131
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:133
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:159
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:137
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:163
 msgid "The message the giver included with the gift."
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:124
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:124
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:132
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:130
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:156
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:126
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:152
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:134
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:160
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:134
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:160
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:124
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:126
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:152
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:130
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:156
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:132
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:134
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:160
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:138
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:164
 msgid "The gift code the recipient can use to redeem their gift."
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:125
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:125
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:133
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:131
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:157
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:127
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:153
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:135
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:161
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:135
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:161
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:125
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:127
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:153
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:131
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:157
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:133
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:135
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:161
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:139
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:165
 msgid "The ID of the order."
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:126
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:126
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:134
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:132
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:158
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:128
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:154
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:136
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:162
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:136
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:162
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:126
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:128
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:154
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:132
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:158
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:134
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:136
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:162
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:140
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:166
 msgid "The date of the order."
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:127
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:127
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:135
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:133
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:159
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:129
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:155
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:137
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:163
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:137
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:163
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:127
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:129
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:155
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:133
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:159
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:135
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:137
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:163
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:141
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:167
 msgid "The total cost of the order."
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:128
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:128
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:136
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:134
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:160
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:130
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:156
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:138
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:164
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:138
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:164
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:128
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:130
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:156
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:134
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:160
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:136
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:138
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:164
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:142
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:168
 msgid "The URL of the order."
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:129
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:129
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:137
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:135
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:161
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:131
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:157
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:139
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:165
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:139
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:165
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:129
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:131
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:157
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:135
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:161
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:137
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:139
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:165
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:143
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:169
 msgid "Billing Info Name"
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:130
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:130
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:138
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:136
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:162
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:132
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:158
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:140
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:166
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:140
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:166
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:130
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:132
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:158
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:136
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:162
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:138
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:140
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:166
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:144
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:170
 msgid "Billing Info Street"
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:131
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:131
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:139
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:137
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:163
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:133
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:159
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:141
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:167
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:141
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:167
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:131
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:133
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:159
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:137
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:163
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:139
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:141
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:167
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:145
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:171
 msgid "Billing Info Street 2"
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:132
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:132
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:140
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:138
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:164
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:134
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:160
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:142
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:168
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:142
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:168
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:132
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:134
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:160
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:138
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:164
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:140
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:142
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:168
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:146
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:172
 msgid "Billing Info City"
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:133
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:133
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:141
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:139
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:165
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:135
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:161
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:143
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:169
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:143
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:169
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:133
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:135
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:161
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:139
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:165
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:141
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:143
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:169
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:147
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:173
 msgid "Billing Info State"
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:134
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:134
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:142
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:140
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:166
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:136
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:162
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:144
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:170
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:144
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:170
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:134
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:136
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:162
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:140
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:166
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:142
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:144
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:170
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:148
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:174
 msgid "Billing Info Zip"
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:135
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:135
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:143
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:141
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:167
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:137
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:163
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:145
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:171
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:145
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:171
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:135
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:137
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:163
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:141
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:167
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:143
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:145
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:171
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:149
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:175
 msgid "Billing Info Country"
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:136
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:136
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:144
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:142
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:168
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:138
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:164
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:146
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:172
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:146
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:172
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:136
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:138
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:164
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:142
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:168
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:144
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:146
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:172
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:150
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:176
 msgid "Billing Info Phone"
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:137
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:137
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:145
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:143
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:169
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:139
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:165
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:147
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:173
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:147
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:173
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:137
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:139
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:165
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:143
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:169
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:145
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:147
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:173
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:151
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:177
 msgid "Billing Info Complete Address"
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:138
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:138
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:146
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:144
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:170
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:140
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:166
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:148
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:174
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:148
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:174
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:138
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:140
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:166
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:144
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:170
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:146
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:148
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:174
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:152
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:178
 msgid "Credit Card Type"
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:139
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:139
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:147
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:145
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:171
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:141
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:167
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:149
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:175
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:149
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:175
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:139
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:141
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:167
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:145
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:171
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:147
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:149
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:175
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:153
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:179
 msgid "Credit Card Number (last 4 digits)"
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:140
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:140
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:148
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:146
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:172
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:142
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:168
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:150
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:176
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:150
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:176
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:140
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:142
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:168
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:146
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:172
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:148
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:150
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:176
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:154
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:180
 msgid "Credit Card Expiration Month (mm format)"
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:141
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:141
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:149
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:147
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:173
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:143
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:169
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:151
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:177
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:151
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:177
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:141
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:143
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:169
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:147
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:173
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:149
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:151
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:177
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:155
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:181
 msgid "Credit Card Expiration Year (yyyy format)"
@@ -876,6 +876,7 @@ msgstr ""
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:214
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:246
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:250
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:251
 msgid "Admin"
 msgstr ""
 
@@ -970,4 +971,38 @@ msgstr ""
 #: includes/email.php:127
 #: includes/email.php:132
 msgid "Gift Code: {{ pmprogl_gift_code }}"
+msgstr ""
+
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:102
+#: includes/email.php:45
+#, php-format
+msgid "!!pmprogl_giver_display_name!! has purchased a gift membership to %s"
+msgstr ""
+
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:104
+#, php-format
+msgid "{{ pmprogl_giver_display_name }} has purchased a gift membership to %s"
+msgstr ""
+
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:131
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:157
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:127
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:153
+msgid "The email address of the recipient of the gift (empty if the gift was not emailed to a recipient)."
+msgstr ""
+
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:100
+#: includes/email.php:39
+#, php-format
+msgid "Gift membership purchase confirmation for %s"
+msgstr ""
+
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:108
+#: includes/email.php:33
+#, php-format
+msgid "You have been gifted a membership to %s"
+msgstr ""
+
+#: includes/admin.php:140
+msgid "Check this to set an expiration period for the gifted membership level."
 msgstr ""

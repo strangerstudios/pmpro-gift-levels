@@ -2,40 +2,40 @@
 # This file is distributed under the same license as the Paid Memberships Pro - Gift Levels Add On plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - Gift Levels Add On 1.1.4\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-18T19:33:38+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-09T16:03:52+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Gift Levels Add On 1.1.5\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-gift-levels\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: pmpro-gift-levels.php
+#: pmpro-gift-levels.php:3
 msgid "Paid Memberships Pro - Gift Levels Add On"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: pmpro-gift-levels.php
+#: pmpro-gift-levels.php:4
 msgid "https://www.paidmembershipspro.com/add-ons/pmpro-gift-levels/"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-gift-levels.php
+#: pmpro-gift-levels.php:5
 msgid "Sell a gift certificate that generates a unique gift code for membership to your site."
 msgstr ""
 
 #. Author of the plugin
-#: pmpro-gift-levels.php
+#: pmpro-gift-levels.php:7
 msgid "Paid Memberships Pro"
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-gift-levels.php
+#: pmpro-gift-levels.php:8
 msgid "https://www.paidmembershipspro.com"
 msgstr ""
 
@@ -46,6 +46,17 @@ msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:89
 msgid "This email is sent to the admin as confirmation of gift purchase after checkout."
+msgstr ""
+
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:102
+#: includes/email.php:45
+#, php-format
+msgid "!!pmprogl_giver_display_name!! has purchased a gift membership to %s"
+msgstr ""
+
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:104
+#, php-format
+msgid "{{ pmprogl_giver_display_name }} has purchased a gift membership to %s"
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:129
@@ -70,9 +81,7 @@ msgstr ""
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:157
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:127
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:153
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:135
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:161
-msgid "The email address of the recipient of the gift."
+msgid "The email address of the recipient of the gift (empty if the gift was not emailed to a recipient)."
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:132
@@ -255,7 +264,7 @@ msgstr ""
 msgid "Credit Card Expiration Year (yyyy format)"
 msgstr ""
 
-#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:250
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased-admin.php:251
 msgid "Admin"
 msgstr ""
 
@@ -268,6 +277,12 @@ msgstr ""
 msgid "This email is sent to the gift giver as confirmation of their purchase after checkout."
 msgstr ""
 
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-purchased.php:100
+#: includes/email.php:39
+#, php-format
+msgid "Gift membership purchase confirmation for %s"
+msgstr ""
+
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:86
 #: includes/email.php:34
 msgid "Gift Recipient"
@@ -275,6 +290,17 @@ msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:97
 msgid "This email is sent when the gift giver provides the recipient email address at checkout."
+msgstr ""
+
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:108
+#: includes/email.php:33
+#, php-format
+msgid "You have been gifted a membership to %s"
+msgstr ""
+
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:135
+#: classes/email-templates/class-pmpro-email-template-pmprogl-gift-recipient.php:161
+msgid "The email address of the recipient of the gift."
 msgstr ""
 
 #: classes/pmprogl-class-member-edit-panel.php:13
@@ -324,6 +350,10 @@ msgstr ""
 
 #: includes/admin.php:137
 msgid "Gift Membership Expires"
+msgstr ""
+
+#: includes/admin.php:140
+msgid "Check this to set an expiration period for the gifted membership level."
 msgstr ""
 
 #: includes/admin.php:141
