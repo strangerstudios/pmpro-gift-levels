@@ -124,7 +124,7 @@ class PMPro_Email_Template_PMProGL_Gift_Purchased extends PMPro_Email_Template {
 			return array(
 				'!!pmprogl_giver_display_name!!' => esc_html__( 'The display name of the user who gifted the membership.', 'pmpro-gift-levels' ),
 				'!!pmprogl_giver_email!! ' => esc_html__( 'The email address of the user who gifted the membership.', 'pmpro-gift-levels' ),
-				'!!pmpro_gift_recipient_email!!' => esc_html__( 'The email address of the recipient of the gift.', 'pmpro-gift-levels' ),
+				'!!pmpro_gift_recipient_email!!' => esc_html__( 'The email address of the recipient of the gift (empty if the gift was not emailed to a recipient).', 'pmpro-gift-levels' ),
 				'!!pmprogl_gift_code_url!!' => esc_html__( 'The URL to the page where the recipient can redeem their gift.', 'pmpro-gift-levels' ),
 				'!!pmprogl_gift_message!!' => esc_html__( 'The message the giver included with the gift.', 'pmpro-gift-levels' ),
 				'!!pmprogl_gift_code!!' => esc_html__( 'The gift code the recipient can use to redeem their gift.', 'pmpro-gift-levels' ),
@@ -150,7 +150,7 @@ class PMPro_Email_Template_PMProGL_Gift_Purchased extends PMPro_Email_Template {
 		return array(
 			'{{ pmprogl_giver_display_name }}' => esc_html__( 'The display name of the user who gifted the membership.', 'pmpro-gift-levels' ),
 			'{{ pmprogl_giver_email }}' => esc_html__( 'The email address of the user who gifted the membership.', 'pmpro-gift-levels' ),
-			'{{ pmpro_gift_recipient_email }}' => esc_html__( 'The email address of the recipient of the gift.', 'pmpro-gift-levels' ),
+			'{{ pmpro_gift_recipient_email }}' => esc_html__( 'The email address of the recipient of the gift (empty if the gift was not emailed to a recipient).', 'pmpro-gift-levels' ),
 			'{{ pmprogl_gift_code_url }}' => esc_html__( 'The URL to the page where the recipient can redeem their gift.', 'pmpro-gift-levels' ),
 			'{{ pmprogl_gift_message }}' => esc_html__( 'The message the giver included with the gift.', 'pmpro-gift-levels' ),
 			'{{ pmprogl_gift_code }}' => esc_html__( 'The gift code the recipient can use to redeem their gift.', 'pmpro-gift-levels' ),
