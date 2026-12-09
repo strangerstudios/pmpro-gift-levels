@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-09T16:03:52+00:00\n"
-"Project-Id-Version: Paid Memberships Pro - Gift Levels Add On 1.1.5\n"
+"POT-Creation-Date: 2026-12-09T18:12:34+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Gift Levels Add On 1.1.6\n"
 "Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-gift-levels\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -553,11 +553,11 @@ msgstr ""
 msgid "Below is a list of gift codes you have purchased."
 msgstr ""
 
-#: includes/functions.php:67
+#: includes/functions.php:89
 msgid "No gift codes purchased."
 msgstr ""
 
-#: includes/functions.php:87
+#: includes/functions.php:109
 #, php-format
 msgid "%s: claimed by %s"
 msgstr ""
