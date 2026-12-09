@@ -5,6 +5,28 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
+ * Mark the purchased gift codes user meta as protected.
+ *
+ * The list of gift codes a user has purchased is internal data that this
+ * Add On shows through its own screens. WordPress, PMPro and other plugins
+ * check this before showing or editing a user's meta.
+ *
+ * @since TBD
+ *
+ * @param bool   $protected Whether the meta key is protected.
+ * @param string $meta_key  The meta key.
+ * @param string $meta_type The type of object the meta is for, such as post or user.
+ * @return bool
+ */
+function pmprogl_is_protected_meta( $protected, $meta_key, $meta_type ) {
+	if ( 'user' === $meta_type && 'pmprogl_gift_codes_purchased' === $meta_key ) {
+		return true;
+	}
+	return $protected;
+}
+add_filter( 'is_protected_meta', 'pmprogl_is_protected_meta', 10, 3 );
+
+/**
  * If the gift levels array is not yet set up, populate it from GUI settings.
  */
 function pmprogl_populate_gift_levels_array() {
