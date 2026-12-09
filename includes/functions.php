@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
  * Add On shows through its own screens. WordPress, PMPro and other plugins
  * check this before showing or editing a user's meta.
  *
- * @since TBD
+ * @since 1.1.6
  *
  * @param bool   $protected Whether the meta key is protected.
  * @param string $meta_key  The meta key.

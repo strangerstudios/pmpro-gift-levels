@@ -3,7 +3,7 @@ Contributors: strangerstudios
 Tags: pmpro, paid memberships pro, membership, gift, gift level, gift card, giftcard, gift certificate
 Requires at least: 4.5
 Tested up to: 7.2
-Stable tag: 1.1.5
+Stable tag: 1.1.6
 
 == Description ==
 
@@ -32,6 +32,9 @@ Refer to the [Gift Levels Add On documentation page](https://www.paidmemberships
 Please post it in the issues section of GitHub and we'll fix it as soon as we can. Thanks for helping. https://github.com/strangerstudios/pmpro-gift-levels/issues
 
 == Changelog ==
+= 1.1.6 - 2026-12-09 =
+* SECURITY: Marked the purchased gift codes user meta as protected so generic user meta tools no longer show it. #82 (@dparker1005)
+
 = 1.1.5 - 2026-12-09 =
 * BUG FIX: Fixed the `{{ pmpro_gift_recipient_email }}` variable in the Gift Purchased emails showing the email recipient's address instead of the gift recipient's. #79 (@dparker1005)
 * BUG FIX: Fixed the `{{ billing_street2 }}` variable being empty in Gift Membership emails. #80 (@dparker1005)
