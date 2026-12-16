@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-09T18:12:34+00:00\n"
-"Project-Id-Version: Paid Memberships Pro - Gift Levels Add On 1.1.6\n"
+"POT-Creation-Date: 2026-12-16T16:46:09+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Gift Levels Add On 1.1.7\n"
 "Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-gift-levels\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -320,87 +320,87 @@ msgstr ""
 msgid "Click here to read the Gift Membership Add On documentation."
 msgstr ""
 
-#: includes/admin.php:102
+#: includes/admin.php:103
 msgid "Gift Membership Warning:"
 msgstr ""
 
-#: includes/admin.php:102
+#: includes/admin.php:103
 msgid "The settings of this level are not recommended. Remove the recurring subscription and membership expiration from this level."
 msgstr ""
 
-#: includes/admin.php:110
+#: includes/admin.php:111
 msgid "Gift Level?"
 msgstr ""
 
-#: includes/admin.php:116
+#: includes/admin.php:117
 msgid "Level to Gift"
 msgstr ""
 
-#: includes/admin.php:129
+#: includes/admin.php:130
 msgid "Allow Gift Emails"
 msgstr ""
 
-#: includes/admin.php:132
+#: includes/admin.php:133
 msgid "Check to allow customers to enter the recipient email address at checkout."
 msgstr ""
 
-#: includes/admin.php:133
+#: includes/admin.php:134
 msgid "If an email address is provided, the recipient will automatically receive an email containing a personalized message and a link to claim the gift code. You can customize the \"Gift Recipient\" template on the Memberships > Settings > Email Templates page in the WordPress admin."
 msgstr ""
 
-#: includes/admin.php:137
+#: includes/admin.php:138
 msgid "Gift Membership Expires"
 msgstr ""
 
-#: includes/admin.php:140
+#: includes/admin.php:141
 msgid "Check this to set an expiration period for the gifted membership level."
 msgstr ""
 
-#: includes/admin.php:141
+#: includes/admin.php:142
 msgid "If you do not set an expiration period, the gift recipient's membership will never expire."
 msgstr ""
 
-#: includes/admin.php:145
+#: includes/admin.php:146
 msgid "Gift Expiration Period"
 msgstr ""
 
-#: includes/admin.php:150
+#: includes/admin.php:151
 msgid "Day(s)"
 msgstr ""
 
-#: includes/admin.php:150
+#: includes/admin.php:151
 msgid "Week(s)"
 msgstr ""
 
-#: includes/admin.php:150
+#: includes/admin.php:151
 msgid "Month(s)"
 msgstr ""
 
-#: includes/admin.php:150
+#: includes/admin.php:151
 msgid "Year(s)"
 msgstr ""
 
-#: includes/admin.php:156
+#: includes/admin.php:157
 msgid "Set the duration of membership access once the gift membership is redeemed."
 msgstr ""
 
-#: includes/admin.php:222
+#: includes/admin.php:223
 msgid "[DELETED]"
 msgstr ""
 
-#: includes/admin.php:226
+#: includes/admin.php:227
 msgid "Gift Code Purchased"
 msgstr ""
 
-#: includes/admin.php:241
+#: includes/admin.php:242
 msgid "Gift Recipient Email"
 msgstr ""
 
-#: includes/admin.php:262
+#: includes/admin.php:263
 msgid "Gift Codes"
 msgstr ""
 
-#: includes/admin.php:291
+#: includes/admin.php:292
 msgid "This discount code was purchased as a gift by"
 msgstr ""
 
