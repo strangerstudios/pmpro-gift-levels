@@ -89,7 +89,8 @@ function pmprogl_membership_level_after_other_settings() {
 			<p><?php esc_html_e( 'This level can be assigned as a "gift level" that users can purchase. After checkout, the gift giver will receive a code they can share with the recipient. To enable this feature, choose a level from the dropdown below. The selected level is the level that will be given to the user who claims the gift code generated after purchase.', 'pmpro-gift-levels' ); ?> <a rel="nofollow noopener" href="https://www.paidmembershipspro.com/add-ons/pmpro-gift-levels/?utm_source=plugin&utm_medium=pmpro-membershiplevels&utm_campaign=add-ons&utm_content=pmpro-gift-levels" target="_blank"><?php esc_html_e( 'Click here to read the Gift Membership Add On documentation.', 'pmpro-gift-levels' ); ?></a></p>
 			<?php
 				// Populate an array of all membership levels, then remove the currently edited level from the array.
-				$giftable_levels = pmpro_sort_levels_by_order( pmpro_getAllLevels(false, true) );
+				// Include levels with signups disabled: a gift code can still check out for them.
+				$giftable_levels = pmpro_sort_levels_by_order( pmpro_getAllLevels( true, true ) );
 				if ( ! empty( strval( $edit_level_id ) ) && ! empty( $giftable_levels[ strval( $edit_level_id ) ] ) ) {
 					$current_level = $giftable_levels[ strval( $edit_level_id ) ];
 					unset( $giftable_levels[ strval( $edit_level_id ) ] );
